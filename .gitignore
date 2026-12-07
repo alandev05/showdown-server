@@ -1,0 +1,11 @@
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+.DS_Store
+
+# secrets: only the .env.example templates are committed
+.env
+.env.*
+!.env.example
